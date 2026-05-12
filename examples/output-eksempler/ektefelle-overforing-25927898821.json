@@ -1,0 +1,60 @@
+{
+  "scenarioType": "ektefelle-overforing",
+  "beskrivelse": "SELVTILFREDS KAR har overført 50% av aksjene i INTERNASJONAL FASCINERENDE KATT GJERDE til ektefelle FORDEKT GALLAUNIFORM",
+  "generertTidspunkt": "2026-05-12T19:00:09.770Z",
+  "personer": [
+    {
+      "foedselsnummer": "25927898821",
+      "navn": "SELVTILFREDS KAR",
+      "foedselsdato": "1978-12-25",
+      "kjoenn": "kvinne",
+      "bostedsland": "NOR",
+      "ektefelleFnr": "26907697702"
+    },
+    {
+      "foedselsnummer": "26907697702",
+      "navn": "FORDEKT GALLAUNIFORM",
+      "foedselsdato": "1976-10-26",
+      "kjoenn": "mann",
+      "bostedsland": "NOR",
+      "ektefelleFnr": "25927898821"
+    }
+  ],
+  "selskaper": [
+    {
+      "organisasjonsnummer": "210149252",
+      "navn": "INTERNASJONAL FASCINERENDE KATT GJERDE",
+      "organisasjonsform": "ENK",
+      "aksjekapital": 0,
+      "antallAksjer": 0
+    }
+  ],
+  "eierskap": [
+    {
+      "selskapOrgnr": "210149252",
+      "aksjonaerer": [
+        {
+          "aksjonaerFnr": "25927898821",
+          "antallAksjer": 50,
+          "eierandelProsent": 50
+        },
+        {
+          "aksjonaerFnr": "26907697702",
+          "antallAksjer": 50,
+          "eierandelProsent": 50
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "kildeFraTenor": true,
+    "tenorEksportFiler": [
+      "tests\\fixtures\\person_25927898821_soekdata.json"
+    ],
+    "risikoOmraader": [
+      "ektefelle-overforing",
+      "verdsettelse",
+      "kontinuitetsprinsippet"
+    ]
+  }
+}

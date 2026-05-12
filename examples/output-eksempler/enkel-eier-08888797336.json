@@ -1,0 +1,46 @@
+{
+  "scenarioType": "enkel-eier",
+  "beskrivelse": "FYLDIG ETAT eier 100% av DOGMATISK INTERNASJONAL TIGER AS",
+  "generertTidspunkt": "2026-05-12T19:00:09.767Z",
+  "personer": [
+    {
+      "foedselsnummer": "08888797336",
+      "navn": "FYLDIG ETAT",
+      "foedselsdato": "1987-08-08",
+      "kjoenn": "mann",
+      "bostedsland": "NOR",
+      "ektefelleFnr": "15888997684"
+    }
+  ],
+  "selskaper": [
+    {
+      "organisasjonsnummer": "210383212",
+      "navn": "DOGMATISK INTERNASJONAL TIGER AS",
+      "organisasjonsform": "AS",
+      "stiftelsesdato": "2014-08-06",
+      "aksjekapital": 30000,
+      "antallAksjer": 1
+    }
+  ],
+  "eierskap": [
+    {
+      "selskapOrgnr": "210383212",
+      "aksjonaerer": [
+        {
+          "aksjonaerFnr": "08888797336",
+          "antallAksjer": 1,
+          "eierandelProsent": 100
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "kildeFraTenor": true,
+    "tenorEksportFiler": [
+      "tests\\fixtures\\person_08888797336_soekdata.json"
+    ],
+    "risikoOmraader": [
+      "grunnleggende-eierskap"
+    ]
+  }
+}

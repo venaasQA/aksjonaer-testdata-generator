@@ -1,0 +1,84 @@
+{
+  "scenarioType": "familieselskap",
+  "beskrivelse": "INTERNASJONAL FASCINERENDE KATT GJERDE eid av 4 familiemedlemmer",
+  "generertTidspunkt": "2026-05-12T19:00:09.771Z",
+  "personer": [
+    {
+      "foedselsnummer": "25927898821",
+      "navn": "SELVTILFREDS KAR",
+      "foedselsdato": "1978-12-25",
+      "kjoenn": "kvinne",
+      "bostedsland": "NOR",
+      "ektefelleFnr": "26907697702"
+    },
+    {
+      "foedselsnummer": "26907697702",
+      "navn": "FORDEKT GALLAUNIFORM",
+      "foedselsdato": "1976-10-26",
+      "kjoenn": "mann",
+      "bostedsland": "NOR",
+      "ektefelleFnr": "25927898821"
+    },
+    {
+      "foedselsnummer": "23900798784",
+      "navn": "ORIENTAL DAMESYKKEL",
+      "foedselsdato": "2007-10-23",
+      "kjoenn": "mann",
+      "bostedsland": "NOR"
+    },
+    {
+      "foedselsnummer": "22900299463",
+      "navn": "KJEMPENDE MALERBUKSE",
+      "foedselsdato": "2002-10-22",
+      "kjoenn": "kvinne",
+      "bostedsland": "NOR"
+    }
+  ],
+  "selskaper": [
+    {
+      "organisasjonsnummer": "210149252",
+      "navn": "INTERNASJONAL FASCINERENDE KATT GJERDE",
+      "organisasjonsform": "ENK",
+      "aksjekapital": 0,
+      "antallAksjer": 0
+    }
+  ],
+  "eierskap": [
+    {
+      "selskapOrgnr": "210149252",
+      "aksjonaerer": [
+        {
+          "aksjonaerFnr": "25927898821",
+          "antallAksjer": 100,
+          "eierandelProsent": 25
+        },
+        {
+          "aksjonaerFnr": "26907697702",
+          "antallAksjer": 100,
+          "eierandelProsent": 25
+        },
+        {
+          "aksjonaerFnr": "23900798784",
+          "antallAksjer": 100,
+          "eierandelProsent": 25
+        },
+        {
+          "aksjonaerFnr": "22900299463",
+          "antallAksjer": 100,
+          "eierandelProsent": 25
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "kildeFraTenor": true,
+    "tenorEksportFiler": [
+      "tests\\fixtures\\person_25927898821_soekdata.json"
+    ],
+    "risikoOmraader": [
+      "interessefellesskap",
+      "gaver-mellom-naerstaaende",
+      "utbyttefordeling"
+    ]
+  }
+}
